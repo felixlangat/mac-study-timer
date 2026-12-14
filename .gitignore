@@ -35,3 +35,7 @@ xcuserdata/
 *.swp
 *.swo
 *~
+
+# Local AI / Agent Configs
+.agents/
+.agent/
